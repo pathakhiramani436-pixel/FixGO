@@ -1,0 +1,1223 @@
+# FIXGO
+
+# COMPLETE APP DEVELOPMENT MASTER PROMPT
+
+## Full Product Specification: Original Features + New Upgrades
+
+Build a complete, modern, production-ready application called **FixGo**.
+
+FixGo is an all-in-one repair marketplace, AI-powered problem-solving platform, neighbourhood community and home-maintenance companion.
+
+The application should help people solve everyday problems, discover local service providers, learn practical skills, request repairs, communicate with helpers, maintain their homes and share useful knowledge.
+
+**IMPORTANT: BUILD THE ACTUAL FIXGO APPLICATION.** Do not build a chatbot about FixGo, a presentation, a landing page alone, or a static prototype.
+
+---
+
+# PART 1: PRODUCT IDENTITY AND VISION
+
+## 1.1 Product Name
+FixGo
+
+## 1.2 Product Vision
+
+Make FixGo the everyday destination for fixing, maintaining, learning about and improving things.
+
+FixGo should combine:
+
+- A real service-provider marketplace.
+- AI-powered problem-solving assistance.
+- A practical community.
+- A household management system.
+- A daily learning platform.
+- A booking and communication system.
+- A gamified contribution and achievement system.
+
+The product must provide genuine utility even when users do not currently have a repair problem.
+
+## 1.3 Product Principles
+
+1. Real users and real data only.
+2. No fabricated marketplace listings.
+3. No fake helper profiles or reviews.
+4. No decorative buttons that do nothing.
+5. No unfinished features presented as completed.
+6. A useful free experience.
+7. Strong security and privacy.
+8. Excellent mobile experience.
+9. Fast loading and reliable performance.
+10. Transparent service-provider approval and verification.
+11. Accessible design and regional-language support.
+12. Healthy engagement rather than manipulative addiction mechanics.
+
+---
+
+# PART 2: PLATFORM AND TECHNOLOGY REQUIREMENTS
+
+Build FixGo using whichever technology stack is most suitable.
+
+There is NO mandatory hosting provider, database, backend, AI provider, framework or app-building platform.
+
+The development team must independently select suitable technologies.
+
+The system should support:
+
+- Web application.
+- Android application or installable Android experience.
+- iOS application or installable iOS experience.
+- Responsive desktop experience.
+- Secure backend services.
+- Persistent database.
+- Media storage.
+- Authentication.
+- AI integration.
+- Notifications.
+- Maps and location services where appropriate.
+- Payment integration when legally and operationally ready.
+
+Avoid unnecessary vendor lock-in.
+
+Keep integrations modular so that AI providers, databases, hosting services and other external providers can be changed without rebuilding the entire application.
+
+---
+
+# PART 3: USER TYPES AND ACCOUNTS
+
+Create the following user roles.
+
+## 3.1 Public Customer
+
+Customers can:
+
+- Register and sign in.
+- Create a personal profile.
+- Submit repair requests.
+- Find service providers.
+- Use FixAI.
+- Ask the community for help.
+- Book services.
+- Message helpers.
+- Upload photos and videos.
+- Save solutions.
+- Review completed eligible bookings.
+- Manage household records.
+- Earn FixPoints and achievements.
+
+## 3.2 Helper / Service Provider
+
+Helpers can:
+
+- Register an account.
+- Apply to become a helper.
+- Create a professional profile.
+- Select service categories.
+- Describe their experience.
+- Add a service area.
+- Upload a portfolio.
+- Submit service listings.
+- Manage availability.
+- Receive booking requests.
+- Accept or decline requests.
+- Communicate with customers.
+- Track completed jobs.
+- Receive genuine customer reviews.
+
+Helper approval must be controlled by the platform's review process.
+
+## 3.3 Community Contributor
+
+Customers and helpers can participate in community discussions, share useful solutions and contribute educational content.
+
+Community participation must not automatically grant professional credentials.
+
+## 3.4 Administrator
+
+Administrators operate a separate protected Admin application.
+
+The Admin application must never be merged into the main customer-facing application.
+
+---
+
+# PART 4: AUTHENTICATION AND ONBOARDING
+
+The first screen must be the sign-in screen.
+
+Implement:
+
+- Sign in.
+- Create account.
+- Forgot password.
+- Password recovery.
+- Email verification.
+- Secure session management.
+- Sign out.
+- Profile creation.
+- Account settings.
+- Account deletion.
+- Privacy controls.
+
+New users must be able to create a customer account.
+
+Users interested in providing services can apply to become helpers.
+
+Do not allow unauthorised access to private application features.
+
+Provide a clean onboarding experience that explains the main benefits of FixGo.
+
+---
+
+# PART 5: MAIN HOME SCREEN
+
+Create a premium, modern, spacious and colourful home dashboard.
+
+Include:
+
+1. Personal greeting.
+2. Search bar.
+3. Describe a Problem button.
+4. Find a Fixer shortcut.
+5. FixAI shortcut.
+6. Community shortcut.
+7. FixGo Daily challenge.
+8. Daily maintenance tip.
+9. FixPoints and level progress.
+10. Upcoming bookings.
+11. Upcoming maintenance reminders.
+12. Recently saved solutions.
+13. Community highlights.
+14. My Home shortcut.
+15. Jugaad Academy shortcut.
+
+Use personal data where available.
+
+Do not fill empty screens with fabricated information.
+
+Provide helpful onboarding and empty states.
+
+---
+
+# PART 6: REPAIR REQUEST SYSTEM
+
+Build a complete repair-request workflow.
+
+Users must be able to:
+
+- Select a repair category.
+- Enter a problem title.
+- Describe the issue.
+- Upload photographs.
+- Upload short videos.
+- Select an approximate location or service area.
+- Choose remote or in-person assistance where supported.
+- Select preferred dates.
+- Select urgency.
+- Submit a request.
+- Edit eligible requests.
+- Cancel eligible requests.
+- View request history.
+- Track request progress.
+
+Categories should include:
+
+- Plumbing.
+- Electrical.
+- Home appliances.
+- Furniture.
+- Carpentry.
+- Computers and technology.
+- Gardening.
+- Vehicle-related services.
+- Household maintenance.
+- Other supported categories.
+
+Provide safety warnings for hazardous situations.
+
+Never encourage users to perform dangerous repairs themselves.
+
+---
+
+# PART 7: FIND A FIXER MARKETPLACE
+
+This is one of the most important parts of FixGo.
+
+Build a real marketplace connecting customers with service providers.
+
+Features:
+
+- Search helpers.
+- Search service listings.
+- Category browsing.
+- Location-based discovery.
+- Manual area search.
+- Map view.
+- List view.
+- Helper profiles.
+- Service descriptions.
+- Portfolios.
+- Experience information.
+- Service areas.
+- Availability.
+- Indicative prices.
+- Favourite helpers.
+- Contact options.
+- Booking requests.
+- Customer feedback.
+- Genuine reviews.
+- Search filters.
+
+Only genuine published listings should appear.
+
+Do not display fabricated providers, ratings, reviews or availability.
+
+Do not claim that a provider is verified unless the platform has actually completed the relevant checks.
+
+---
+
+# PART 8: HELPER PROFILES AND SERVICE LISTINGS
+
+Create detailed helper profiles.
+
+Profile information:
+
+- Name.
+- Profile picture.
+- Introduction.
+- Service categories.
+- Service area.
+- Experience information.
+- Portfolio.
+- Languages supported.
+- Availability.
+- Published services.
+- Genuine eligible reviews.
+
+Helper application workflow:
+
+1. Register.
+2. Complete application.
+3. Select services.
+4. Add profile information.
+5. Submit application.
+6. Await administrator review.
+7. Receive approval or rejection.
+8. If approved, create and publish eligible service listings.
+
+Allow helpers to:
+
+- Edit profiles.
+- Manage listings.
+- Pause listings.
+- Update availability.
+- Receive booking requests.
+- Manage bookings.
+- Communicate with customers.
+
+---
+
+# PART 9: BOOKING SYSTEM
+
+Create a complete booking system.
+
+Customer features:
+
+- Select a helper.
+- Select a service.
+- Submit a booking request.
+- Choose a preferred time.
+- Provide additional details.
+- View booking status.
+- Reschedule where permitted.
+- Cancel where permitted.
+- Contact the helper.
+- Confirm completion.
+- Submit eligible feedback.
+
+Helper features:
+
+- View booking requests.
+- Accept requests.
+- Decline requests.
+- Propose another time.
+- Confirm appointments.
+- Update job progress.
+- Mark work completed.
+- Communicate with customers.
+
+Booking statuses:
+
+- Requested.
+- Awaiting Helper.
+- Changes Proposed.
+- Confirmed.
+- In Progress.
+- Completed.
+- Cancelled.
+- Disputed.
+
+Prevent duplicate and conflicting bookings where availability information allows it.
+
+---
+
+# PART 10: MESSAGING SYSTEM
+
+Build a fully functional communication system.
+
+Features:
+
+- Customer-helper conversations.
+- Conversation inbox.
+- Text messaging.
+- Message timestamps.
+- Unread indicators.
+- Conversation history.
+- Image attachments.
+- Document attachments.
+- Notifications.
+- Block user.
+- Report conversation.
+- Mute conversation.
+
+Messages must be stored securely.
+
+Only authorised participants should access a conversation.
+
+Do not expose private contact information without permission.
+
+---
+
+# PART 11: FIXAI AND JUGAAD AI
+
+FixAI is the AI-powered problem-solving assistant inside FixGo.
+
+Its purpose is to help users understand problems and find safe next steps.
+
+Features:
+
+- Text-based problem descriptions.
+- Image-based problem input where supported.
+- Clarifying questions.
+- Plain-language explanations.
+- Possible causes with uncertainty clearly explained.
+- Safe basic troubleshooting.
+- Step-by-step low-risk guidance.
+- Recommendations to contact qualified professionals.
+- Regional-language explanations.
+- Saved AI sessions.
+- Repair history.
+- Suggested marketplace categories.
+- Related community solutions.
+
+## 11.1 AI Visual Assistance
+
+Where supported, generate useful explanatory diagrams or visual concepts.
+
+These should help users understand the issue.
+
+Do not generate misleading claims that a repair has been completed or inspected.
+
+## 11.2 AI Memory
+
+Allow users to revisit their previous problem-solving sessions.
+
+Remember relevant user-approved repair history and saved information.
+
+Provide controls to delete saved sessions.
+
+## 11.3 Safety
+
+Never provide hazardous step-by-step repair instructions for dangerous electrical systems, gas leaks, fire risks or structural hazards.
+
+In such cases, prioritise safety and recommend qualified assistance.
+
+## 11.4 AI Integration
+
+Connect an actual AI provider through secure backend services.
+
+Never expose secret AI API keys in frontend code.
+
+Handle provider failures, usage limits and costs gracefully.
+
+---
+
+# PART 12: SEARCH COMMUNITY
+
+Create a free community-help option.
+
+Users can:
+
+- Search previous problems.
+- Read solutions.
+- Ask questions.
+- Post descriptions.
+- Receive replies.
+- Save useful discussions.
+- Vote for helpful answers.
+- Follow topics.
+- Mark useful answers as solutions.
+
+The community should help people learn from other people's experiences.
+
+Clearly distinguish personal suggestions from professional advice.
+
+---
+
+# PART 13: COMMUNITY HUB
+
+Build a practical social community.
+
+Features:
+
+## 13.1 Community Feed
+
+- Posts.
+- Comments.
+- Replies.
+- Likes.
+- Helpful votes.
+- Saves.
+- Topic categories.
+- Search.
+- Follow topics.
+
+## 13.2 I Fixed It!
+
+Allow users to share successful projects and lessons learned.
+
+## 13.3 Before and After
+
+Allow users to upload before-and-after photographs with descriptions.
+
+## 13.4 How-To Video Hub
+
+Support short educational videos.
+
+Include:
+
+- Video uploads.
+- Captions or descriptions.
+- Categories.
+- Search.
+- Helpful votes.
+- Reporting.
+- Moderation.
+
+## 13.5 Problem Description Box
+
+A simple place to explain an issue and ask the community for suggestions.
+
+## 13.6 Community Safety
+
+Include reporting, blocking, moderation, spam protection and content review.
+
+Do not promote unsafe repair demonstrations.
+
+---
+
+# PART 14: FIXGO DAILY
+
+Build a dedicated daily engagement system.
+
+This is intended to make FixGo useful even when users have no current repair problem.
+
+Features:
+
+1. Daily Jugaad Challenge.
+2. Daily home-care tip.
+3. Daily household quiz.
+4. Daily maintenance activity.
+5. Weekly themed challenge.
+6. Daily progress tracker.
+7. Challenge completion history.
+8. XP rewards.
+9. Achievement progress.
+10. Optional reminders.
+
+Examples:
+
+- Learn how to identify common household tools.
+- Complete a household maintenance checklist.
+- Answer a question about appliance care.
+- Learn a water-saving tip.
+- Discover a safe way to prevent common household problems.
+
+Challenges must have real completion logic and must not award duplicate rewards.
+
+Do not use manipulative engagement mechanics.
+
+---
+
+# PART 15: GAMIFICATION
+
+Create a complete FixGo gamification system.
+
+## 15.1 FixPoints
+
+Users earn points for useful activities.
+
+Examples:
+
+- Completing learning activities.
+- Completing challenges.
+- Sharing useful knowledge.
+- Providing helpful answers.
+- Contributing approved educational content.
+
+## 15.2 Levels
+
+Create a progression system:
+
+- Beginner.
+- Skilled.
+- Expert.
+- Advanced Contributor.
+- Community Champion.
+
+These are engagement levels, not professional certifications.
+
+## 15.3 Badges
+
+Create achievement badges for:
+
+- First helpful answer.
+- First completed challenge.
+- First educational lesson.
+- Helpful community contributor.
+- Consistent learning.
+- Successful community participation.
+
+## 15.4 Streaks
+
+Track voluntary daily or weekly activity.
+
+Do not shame users for missing a day.
+
+## 15.5 Leaderboards
+
+Create weekly community leaderboards based on genuine helpful contributions.
+
+## 15.6 Missions
+
+Add weekly missions with transparent requirements.
+
+Prevent spam and reward manipulation.
+
+---
+
+# PART 16: MY HOME
+
+Create a complete household management section.
+
+Users can:
+
+- Add household appliances.
+- Add furniture.
+- Add household equipment.
+- Add tools.
+- Save brand and model details.
+- Save purchase dates.
+- Upload photographs.
+- Add notes.
+- Record repairs.
+- View service history.
+- Create maintenance tasks.
+- Search household records.
+
+All household records must be private to their owners unless deliberately shared.
+
+---
+
+# PART 17: WARRANTY VAULT
+
+Create a digital warranty management system.
+
+Features:
+
+- Save warranty details.
+- Save purchase dates.
+- Save expiry dates.
+- Store receipts.
+- Upload warranty documents.
+- Organise documents.
+- Search documents.
+- View upcoming expirations.
+- Optional reminder notifications.
+
+Protect documents through secure storage and access controls.
+
+---
+
+# PART 18: MAINTENANCE CALENDAR
+
+Create a household maintenance calendar.
+
+Features:
+
+- Upcoming maintenance tasks.
+- User-created reminders.
+- Appliance maintenance schedules.
+- Repair appointments.
+- Booking dates.
+- Completed task history.
+- Rescheduling.
+- Optional push notifications.
+- Optional email notifications.
+
+Allow users to control reminder frequency.
+
+---
+
+# PART 19: JUGAAD ACADEMY
+
+Build an educational centre inside FixGo.
+
+Include:
+
+- Short learning lessons.
+- Basic tool knowledge.
+- Household maintenance.
+- Appliance care.
+- Problem prevention.
+- Safety awareness.
+- Interactive quizzes.
+- Learning progress.
+- Achievement badges.
+- Beginner-friendly explanations.
+- Searchable lessons.
+- Saved lessons.
+
+Lessons must be reviewed for accuracy and safety.
+
+Do not teach hazardous repair work to unqualified users.
+
+---
+
+# PART 20: NEIGHBOURHOOD HELP
+
+Create a local assistance feature.
+
+Features:
+
+- Discover nearby approved helpers.
+- Search service areas.
+- Find relevant community discussions.
+- Explore local service categories.
+- Request assistance.
+- Choose approximate location sharing.
+- Manual area search.
+- Location privacy controls.
+
+Do not reveal exact home addresses or private location data without consent.
+
+---
+
+# PART 21: MY HOME PASSPORT
+
+Create a central household dashboard.
+
+It should contain:
+
+- Household appliances.
+- Equipment records.
+- Warranty information.
+- Receipts.
+- Repair history.
+- Bookings.
+- Maintenance schedules.
+- Upcoming reminders.
+- Saved solutions.
+- Saved FixAI sessions.
+
+Provide search, filtering and organisation tools.
+
+---
+
+# PART 22: FIXGO CHAMPIONS
+
+Create a recognition programme.
+
+Features:
+
+- Weekly helpful contributor.
+- Most useful community solution.
+- Helper spotlight.
+- Community achievements.
+- Contribution history.
+- Weekly recognition badges.
+
+Rankings must use real activity and transparent criteria.
+
+Allow users to opt out of public recognition.
+
+---
+
+# PART 23: NOTIFICATIONS
+
+Build a complete notification centre.
+
+Notifications may include:
+
+- New messages.
+- Booking requests.
+- Booking confirmations.
+- Booking changes.
+- Booking cancellations.
+- Community replies.
+- Helpful answer notifications.
+- Challenge reminders.
+- Maintenance reminders.
+- Warranty expiry reminders.
+- Moderation updates.
+
+Include:
+
+- Read/unread status.
+- Notification preferences.
+- Quiet hours.
+- Frequency settings.
+- Push notification support where available.
+- Email notification support where available.
+
+Do not send unwanted promotional notifications.
+
+---
+
+# PART 24: PROFILE AND ACCOUNT SETTINGS
+
+Create a complete profile section.
+
+Customers can manage:
+
+- Name.
+- Profile picture.
+- Contact details.
+- Language.
+- Saved helpers.
+- Saved solutions.
+- Repair history.
+- Home records.
+- FixPoints.
+- Badges.
+- Notification settings.
+- Privacy settings.
+- Account security.
+
+Helpers can additionally manage:
+
+- Service profile.
+- Listings.
+- Portfolio.
+- Availability.
+- Booking history.
+- Application status.
+
+---
+
+# PART 25: PAYMENTS AND PREMIUM FEATURES
+
+Design a secure monetisation system.
+
+Potential features:
+
+- Service payments.
+- Booking-related payments.
+- Receipts.
+- Payment history.
+- Refund handling.
+- Premium membership.
+- Optional premium tools.
+
+A possible premium offering may include:
+
+- Enhanced FixAI capabilities.
+- More advanced visual explanations.
+- Additional household organisation tools.
+- Premium learning resources.
+- Advanced repair-history organisation.
+
+The free plan must remain useful.
+
+Do not make basic problem reporting, essential safety information or basic community access dependent on payment.
+
+Use a compliant payment provider.
+
+Do not store raw card details.
+
+Display fees, taxes, renewal terms and cancellation rules clearly.
+
+Payment processing and payouts must be implemented only with appropriate legal, financial and adult/business oversight where required.
+
+Do not claim payment or escrow functionality until it is actually integrated and tested.
+
+---
+
+# PART 26: SEPARATE ADMIN APPLICATION
+
+Create a completely separate Admin Dashboard application.
+
+Do not place the Admin Dashboard inside the main FixGo app.
+
+Admin features:
+
+1. Secure administrator login.
+2. Dashboard overview.
+3. User management.
+4. Helper applications.
+5. Helper approvals.
+6. Helper rejection.
+7. Listing moderation.
+8. Service category management.
+9. Booking overview.
+10. Dispute management.
+11. Community moderation.
+12. Report management.
+13. Challenge management.
+14. Jugaad Academy content management.
+15. Notification management.
+16. Abuse monitoring.
+17. Audit logs.
+18. Admin role management.
+19. Platform configuration.
+
+Use role-based permissions.
+
+Protect privileged access with stronger authentication where available.
+
+Log administrative actions.
+
+Never expose administrator credentials or privileged backend secrets in the main application.
+
+---
+
+# PART 27: DATABASE AND BACKEND
+
+Design a proper backend and persistent data system.
+
+The architecture should support:
+
+- User accounts.
+- Profiles.
+- Helper applications.
+- Helper approvals.
+- Service listings.
+- Repair requests.
+- Bookings.
+- Conversations.
+- Messages.
+- Media uploads.
+- Community posts.
+- Comments.
+- Reactions.
+- Reports.
+- Challenges.
+- Challenge completions.
+- XP ledger.
+- Badges.
+- Leaderboards.
+- Home items.
+- Warranty records.
+- Maintenance tasks.
+- Learning lessons.
+- Notifications.
+- Payment records.
+
+Requirements:
+
+- Proper data relationships.
+- Data validation.
+- Access control.
+- Secure file storage.
+- Database indexing.
+- Reliable migrations.
+- Backups.
+- Data recovery.
+- Account deletion.
+- Data export.
+- API documentation.
+
+Use real persistent data.
+
+Do not use mock databases or temporary browser-only storage as a substitute for required production persistence.
+
+---
+
+# PART 28: SECURITY AND PRIVACY
+
+Implement:
+
+- Secure authentication.
+- Server-side authorisation.
+- Role-based permissions.
+- Private file storage.
+- Input validation.
+- Rate limiting.
+- Spam protection.
+- Secure session handling.
+- Protected API credentials.
+- Audit logs.
+- Privacy settings.
+- User blocking.
+- User reporting.
+- Account deletion.
+- Data export.
+- Location privacy.
+- Secure message access.
+- Secure admin access.
+
+Prevent users from accessing other users' private information.
+
+Never expose secrets or privileged keys in public frontend code.
+
+---
+
+# PART 29: DESIGN AND USER EXPERIENCE
+
+Create a premium, modern and friendly interface.
+
+Design direction:
+
+- Clean light theme.
+- Fresh green and neutral colour palette.
+- Modern typography.
+- Spacious layouts.
+- Rounded cards.
+- Clear icons.
+- Smooth transitions.
+- Consistent buttons.
+- Attractive illustrations where useful.
+- Mobile-first responsive design.
+
+The app must not look congested.
+
+Prioritise clarity and speed.
+
+All screens should have a consistent design system.
+
+Include dark mode as an optional future-ready theme if feasible.
+
+---
+
+# PART 30: PERFORMANCE OPTIMISATION
+
+Make FixGo fast.
+
+Requirements:
+
+- Fast initial loading.
+- Optimised images.
+- Lazy-loaded media.
+- Paginated feeds.
+- Efficient API requests.
+- Database indexing.
+- Reduced unnecessary rendering.
+- Efficient caching.
+- Background processing.
+- Responsive mobile layouts.
+- Proper error handling.
+- Network failure recovery.
+- Optimised application bundles.
+
+Do not let the home screen wait for non-essential services to load.
+
+---
+
+# PART 31: TESTING
+
+Test the complete application before declaring it ready.
+
+Authentication:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password recovery.
+
+Marketplace:
+
+- Search.
+- Filters.
+- Helper profiles.
+- Listings.
+- Favourites.
+- Location search.
+
+Helper:
+
+- Applications.
+- Approval.
+- Listing creation.
+- Listing publication.
+- Availability.
+
+Bookings:
+
+- Requests.
+- Acceptance.
+- Rejection.
+- Rescheduling.
+- Cancellation.
+- Completion.
+
+Messaging:
+
+- Sending.
+- Receiving.
+- Attachments.
+- Unread status.
+- Blocking.
+- Reporting.
+
+Community:
+
+- Posts.
+- Comments.
+- Replies.
+- Likes.
+- Helpful votes.
+- Saves.
+- Moderation.
+
+FixAI:
+
+- Text input.
+- Image input where supported.
+- Normal questions.
+- Uncertain cases.
+- Safety cases.
+- AI provider failures.
+
+Daily:
+
+- Challenges.
+- Quizzes.
+- Completion.
+- Rewards.
+- Duplicate prevention.
+
+My Home:
+
+- Item creation.
+- Warranty records.
+- Uploads.
+- Maintenance reminders.
+- Repair history.
+
+Security:
+
+- User permissions.
+- Admin permissions.
+- Private files.
+- Account deletion.
+- Data access restrictions.
+
+Performance:
+
+- Mobile speed.
+- Desktop speed.
+- Slow connections.
+- Loading states.
+- Error handling.
+
+Do not mark a feature complete merely because its screen is visible.
+
+---
+
+# PART 32: DEVELOPMENT PRIORITIES
+
+Build the application in the following order.
+
+## PHASE 1: CORE PRODUCT
+
+- Authentication.
+- User profiles.
+- Helper applications.
+- Marketplace.
+- Service listings.
+- Repair requests.
+- Booking system.
+- Messaging.
+- Separate Admin Dashboard.
+
+## PHASE 2: AI AND COMMUNITY
+
+- FixAI.
+- AI provider integration.
+- Community Hub.
+- Image and video uploads.
+- Comments and replies.
+- Solution voting.
+- Saved solutions.
+
+## PHASE 3: DAILY ENGAGEMENT
+
+- FixGo Daily.
+- Daily challenges.
+- Daily tips.
+- Quizzes.
+- FixPoints.
+- Levels.
+- Badges.
+- Streaks.
+- Weekly missions.
+- Leaderboards.
+- Jugaad Academy.
+
+## PHASE 4: HOME MANAGEMENT
+
+- My Home.
+- Warranty Vault.
+- Maintenance Calendar.
+- My Home Passport.
+- Neighbourhood Help.
+- Repair history.
+
+## PHASE 5: BUSINESS READINESS
+
+- Payment integration.
+- Premium membership.
+- Operational tools.
+- Scalability.
+- Production security review.
+
+Complete and test each phase before presenting it as finished.
+
+---
+
+# PART 33: FINAL NON-NEGOTIABLE REQUIREMENTS
+
+1. Build the actual FixGo application.
+2. Do not build a ChatGPT-style assistant as the product.
+3. Do not require a particular development platform or technology vendor.
+4. Do not require Vercel or Supabase.
+5. Use a real backend and persistent database.
+6. Do not use fake users or fake marketplace listings.
+7. Do not create fake bookings, reviews or helper availability.
+8. Make the marketplace a central feature.
+9. Make FixAI a real integrated feature.
+10. Make messaging functional.
+11. Make uploads functional.
+12. Make booking workflows functional.
+13. Make community interactions functional.
+14. Make gamification use real activity data.
+15. Keep private user information secure.
+16. Keep the Admin application completely separate.
+17. Make the application mobile-first and responsive.
+18. Optimise performance and loading speed.
+19. Include clear error and empty states.
+20. Provide complete setup and deployment documentation.
+21. Test every major workflow.
+22. Clearly identify incomplete integrations.
+23. Never claim something works unless it has been tested.
+24. Do not replace the real product with a static demonstration.
+
+# FINAL PRODUCT GOAL
+
+FixGo should become an everyday problem-solving ecosystem.
+
+A customer should be able to report a problem, discover a genuine helper, receive safe AI guidance, ask the community, book a service, communicate, track progress and save the repair history.
+
+A helper should be able to apply, receive approval, publish services, manage bookings and communicate with customers.
+
+Every user should also be able to learn, maintain their home, participate in useful challenges and discover helpful community knowledge.
+
+The result must be a complete, secure, scalable and genuinely functional FixGo application, with a separate Admin Dashboard and no dependency on any single technology provider.

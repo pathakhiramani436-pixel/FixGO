@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+h1, h2, h3, .font-display {
+  font-family: "Outfit", system-ui, sans-serif;
+}
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

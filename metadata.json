@@ -1,0 +1,8 @@
+{
+  "name": "FixGo",
+  "description": "Every Problem Has a Fix. A complete repair and helper marketplace connecting customers with skilled fixers, real-time messaging, community solutions, and FixAI diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
